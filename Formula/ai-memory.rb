@@ -1,26 +1,26 @@
 class AiMemory < Formula
   desc "AI-agnostic persistent memory system — MCP server, HTTP API, and CLI"
   homepage "https://alphaonedev.github.io/ai-memory-mcp/"
-  version "1.0.1"
+  version "1.0.2"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/alphaonedev/ai-memory-mcp/releases/download/v#{version}/ai-memory-aarch64-apple-darwin.tar.gz"
-      sha256 "f6b7d47b60b1c523a0d51aa2bfcb2b33cc50db9b6dc4bf8ce2d1a151547f91aa"
+      sha256 "851564f0920bf4573c94d36e463f83e3c5c5bce72beeb13ca187f73e5c55a4c3"
     else
       url "https://github.com/alphaonedev/ai-memory-mcp/releases/download/v#{version}/ai-memory-x86_64-apple-darwin.tar.gz"
-      sha256 "f6fc83f4759f11b4b595325d159a4388651ec1e28120a392e197a23a01fd7d51"
+      sha256 "da14831cfa66667391f33650608364c8391a87753d070d81144dc627be418f70"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/alphaonedev/ai-memory-mcp/releases/download/v#{version}/ai-memory-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9f9819f77a2d891a53f6aee2b712e4631ea5d499db569970948d62cf43196499"
+      sha256 "bff176add7ef8a59487b7ba1ea344e980c417f8acb6305cebf403d48e154b2b6"
     else
       url "https://github.com/alphaonedev/ai-memory-mcp/releases/download/v#{version}/ai-memory-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "55cfb16406cdf14b9a1149694fec76bc290ca7e49af48010bd58a6670905d132"
+      sha256 "a404fb49d360b1d06c35d30617c1af4323e41425426d34c285ae9ea6d634c804"
     end
   end
 
